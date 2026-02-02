@@ -11,10 +11,10 @@ while True:
         print('Ваше число больше того, что загадано')
         continue
 
-    if guess < number:
+    elif guess < number:
         print('Ваше число меньше того, что загадано')
         continue
 
-    if guess == number:
+    elif guess == number:
         print('Отличная интуиция! Вы угадали число :)')
         break
